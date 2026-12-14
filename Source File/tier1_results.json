@@ -1,0 +1,9 @@
+{
+  "tier": "Tier 1 - Basic 2D-CNN (5x5 spatial patches)",
+  "split": "20% train / 80% test",
+  "OA": 0.6878048780487804,
+  "AA": 0.584005455217485,
+  "Kappa": 0.6376676011731064,
+  "params": 111088,
+  "epochs": 30
+}
